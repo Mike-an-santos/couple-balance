@@ -1,6 +1,6 @@
 // Guarda os ficheiros da app no telemóvel para abrir depressa e funcionar sem rede.
 // Ao mudar a app, aumente o número da versão abaixo.
-const VERSION = 'cb-v1';
+const VERSION = 'cb-v2';
 const FILES = [
   './', 'index.html', 'app.css', 'app.js', 'store.js', 'firebase-config.js', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/badge-96.png',

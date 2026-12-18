@@ -21,4 +21,11 @@
 //  regras do Firestore e o login.)
 // ─────────────────────────────────────────────────────────────
 
-export const firebaseConfig = null;
+export const firebaseConfig = {
+  apiKey: "AIzaSyDOa48AsmZ-cOrFFFInyCP09MQbPH2ZB-I",
+  authDomain: "couple-balance-aaf07.firebaseapp.com",
+  projectId: "couple-balance-aaf07",
+  storageBucket: "couple-balance-aaf07.firebasestorage.app",
+  messagingSenderId: "1072985634812",
+  appId: "1:1072985634812:web:f1cd5e7628a1c219046479"
+};
